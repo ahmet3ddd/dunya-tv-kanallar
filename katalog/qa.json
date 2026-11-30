@@ -1,7 +1,7 @@
 {
  "ulke": "qa",
  "ad": "Katar",
- "guncelleme": "2026-11-23",
+ "guncelleme": "2026-11-30",
  "kanallar": [
   {
    "id": "qa-alarabytvqa",
@@ -141,6 +141,20 @@
    ],
    "url": [
     "https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "qa-qatartelevisionqa",
+   "ad": "Qatar Television",
+   "alt": "general",
+   "ulke": "qa",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/N5RB4sp.png",
+   "iptv": [
+    "QatarTelevision.qa"
+   ],
+   "url": [
+    "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8"
    ]
   }
  ]

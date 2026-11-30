@@ -1,7 +1,7 @@
 {
  "ulke": "ua",
  "ad": "Ukrayna",
- "guncelleme": "2026-11-23",
+ "guncelleme": "2026-11-30",
  "kanallar": [
   {
    "id": "ua-armytvua",
@@ -102,20 +102,6 @@
    ]
   },
   {
-   "id": "ua-reporterua",
-   "ad": "Reporter",
-   "alt": "news",
-   "ulke": "ua",
-   "kalite": "HD",
-   "logo": "https://i.imgur.com/LyA3kBR.png",
-   "iptv": [
-    "Reporter.ua"
-   ],
-   "url": [
-    "http://cdn1.live-tv.od.ua:8081/31chod/31chod-abr/31chod/31chod/playlist.m3u8"
-   ]
-  },
-  {
    "id": "ua-sk1ua",
    "ad": "SK 1",
    "alt": "news",
@@ -169,6 +155,20 @@
    ],
    "url": [
     "https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8"
+   ]
+  },
+  {
+   "id": "ua-1plus1internationalua",
+   "ad": "1+1 International",
+   "alt": "general",
+   "ulke": "ua",
+   "kalite": "HD",
+   "logo": "https://i.imgur.com/LOY0rtp.png",
+   "iptv": [
+    "1Plus1International.ua"
+   ],
+   "url": [
+    "https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8"
    ]
   }
  ]

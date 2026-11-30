@@ -1,7 +1,7 @@
 {
  "ulke": "ch",
  "ad": "İsviçre",
- "guncelleme": "2026-11-23",
+ "guncelleme": "2026-11-30",
  "kanallar": [
   {
    "id": "ch-waterbearch",
@@ -18,20 +18,6 @@
    ]
   },
   {
-   "id": "ch-wedobigstoriesch",
-   "ad": "Wedo Big Stories",
-   "alt": "documentary",
-   "ulke": "ch",
-   "kalite": "FHD",
-   "logo": "https://provider-static.plex.tv/epg/cms/production/49cf6309-0a4a-4d39-bdcc-fa48e4ef84a7/WEDOBIGSTORIES_LIGHTTHEME_-_Sorin_Stoian.png",
-   "iptv": [
-    "WedoBigStories.ch"
-   ],
-   "url": [
-    "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8"
-   ]
-  },
-  {
    "id": "ch-maxtvch",
    "ad": "Max TV",
    "alt": "general",
@@ -43,20 +29,6 @@
    ],
    "url": [
     "https://cdn.katapy.io/cache/stream/katapytv/dieu/playlist.m3u8"
-   ]
-  },
-  {
-   "id": "ch-wedotvamorch",
-   "ad": "Wedo TV Amor",
-   "alt": "general",
-   "ulke": "ch",
-   "kalite": "FHD",
-   "logo": "https://cdn-01.watch4.com/01/1720621000_wedo-amor_white_logo.png",
-   "iptv": [
-    "WedoTVAmor.ch"
-   ],
-   "url": [
-    "https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8"
    ]
   },
   {

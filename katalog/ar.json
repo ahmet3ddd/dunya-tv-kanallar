@@ -1,22 +1,8 @@
 {
  "ulke": "ar",
  "ad": "Arjantin",
- "guncelleme": "2026-11-23",
+ "guncelleme": "2026-11-30",
  "kanallar": [
-  {
-   "id": "ar-a24ar",
-   "ad": "A24",
-   "alt": "news",
-   "ulke": "ar",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/LnXQkIU.png",
-   "iptv": [
-    "A24.ar"
-   ],
-   "url": [
-    "http://138.59.227.20:8000/play/a05u/index.m3u8"
-   ]
-  },
   {
    "id": "ar-canal26ar",
    "ad": "Canal 26",
@@ -60,20 +46,6 @@
    ]
   },
   {
-   "id": "ar-encuentroar",
-   "ad": "Encuentro",
-   "alt": "culture",
-   "ulke": "ar",
-   "kalite": "HD",
-   "logo": "https://i.imgur.com/uBBZR1X.png",
-   "iptv": [
-    "Encuentro.ar"
-   ],
-   "url": [
-    "http://138.59.227.20:8000/play/a05s/index.m3u8"
-   ]
-  },
-  {
    "id": "ar-airedesantafear",
    "ad": "Aire de Santa Fe",
    "alt": "general",
@@ -85,6 +57,20 @@
    ],
    "url": [
     "https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8"
+   ]
+  },
+  {
+   "id": "ar-canal10goyaar",
+   "ad": "Canal 10 Goya",
+   "alt": "general",
+   "ulke": "ar",
+   "kalite": "FHD",
+   "logo": "https://i.ibb.co/cySdXxP/unnamed-5.png",
+   "iptv": [
+    "Canal10Goya.ar"
+   ],
+   "url": [
+    "https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8"
    ]
   },
   {
@@ -158,17 +144,31 @@
    ]
   },
   {
-   "id": "ar-canal10goyaar",
-   "ad": "Canal 10 Goya",
+   "id": "ar-canal12venadotuertoar",
+   "ad": "Canal 12 Venado Tuerto",
+   "alt": "general",
+   "ulke": "ar",
+   "kalite": "HD",
+   "logo": "https://i.imgur.com/b93YC0V.jpeg",
+   "iptv": [
+    "Canal12VenadoTuerto.ar"
+   ],
+   "url": [
+    "https://nd106.republicaservers.com:4433/hls/diegologonitv/index.m3u8"
+   ]
+  },
+  {
+   "id": "ar-canal2gualeguayar",
+   "ad": "Canal 2 Gualeguay",
    "alt": "general",
    "ulke": "ar",
    "kalite": "FHD",
-   "logo": "https://i.ibb.co/cySdXxP/unnamed-5.png",
+   "logo": "https://i.imgur.com/TOlncyp.png",
    "iptv": [
-    "Canal10Goya.ar"
+    "Canal2Gualeguay.ar"
    ],
    "url": [
-    "https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8"
+    "https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8"
    ]
   }
  ]

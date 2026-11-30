@@ -1,7 +1,7 @@
 {
  "ulke": "ae",
  "ad": "BAE",
- "guncelleme": "2026-11-23",
+ "guncelleme": "2026-11-30",
  "kanallar": [
   {
    "id": "ae-alarabiyaprogramsae",
@@ -29,20 +29,6 @@
    ],
    "url": [
     "https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8"
-   ]
-  },
-  {
-   "id": "ae-alarabiyaae",
-   "ad": "Alarabiya",
-   "alt": "news",
-   "ulke": "ae",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/NXFkYFj.png",
-   "iptv": [
-    "Alarabiya.ae"
-   ],
-   "url": [
-    "http://185.9.2.18/chid_146/index.m3u8"
    ]
   },
   {
@@ -102,20 +88,6 @@
    ]
   },
   {
-   "id": "ae-alsharqiyaminkablaae",
-   "ad": "Al Sharqiya Min Kabla",
-   "alt": "general",
-   "ulke": "ae",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/m4qheI4.png",
-   "iptv": [
-    "AlSharqiyaMinKabla.ae"
-   ],
-   "url": [
-    "https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8"
-   ]
-  },
-  {
    "id": "ae-alwoustatvae",
    "ad": "Al Wousta TV",
    "alt": "general",
@@ -169,6 +141,34 @@
    ],
    "url": [
     "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8"
+   ]
+  },
+  {
+   "id": "ae-almashhadae",
+   "ad": "Al Mashhad",
+   "alt": "news",
+   "ulke": "ae",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/6G6fxs5.png",
+   "iptv": [
+    "AlMashhad.ae"
+   ],
+   "url": [
+    "https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]"
+   ]
+  },
+  {
+   "id": "ae-mbcdramaae",
+   "ad": "MBC Drama",
+   "alt": "entertainment",
+   "ulke": "ae",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/g5PWnqp.png",
+   "iptv": [
+    "MBCDrama.ae"
+   ],
+   "url": [
+    "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8"
    ]
   }
  ]

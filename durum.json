@@ -125,13 +125,16 @@
 "BFMTechCo.fr",
 "BFMVar.fr",
 "BRIDGE.ru",
+"BRIDGEAlternative.ru",
 "BRIDGEClassic.ru",
+"BRIDGEClassicRock.ru",
 "BRIDGEDance.ru",
 "BRIDGEDeluxe.ru",
 "BRIDGEEtno.ru",
 "BRIDGEFresh.ru",
 "BRIDGEHits.ru",
 "BRIDGEJazz.ru",
+"BRIDGEKPop.ru",
 "BRIDGERNB.ru",
 "BRIDGERap.ru",
 "BRIDGERock.ru",
@@ -303,6 +306,8 @@
 "ChifengMovieEntertainmentChannel.cn",
 "ChinaMovieChannel.cn",
 "ChinaTravel.cn",
+"ChinaenVivo.cn",
+"ChineMerveille.cn",
 "Chizhik.ru",
 "ChukyoTVNews.jp",
 "ChuvashEn.ru",
@@ -343,6 +348,7 @@
 "CityTheaterChannel.cn",
 "ClassicMusic.ru",
 "CliqueTV.fr",
+"CloseUpChina.cn",
 "ColorfulDramaChannel.cn",
 "CrimeDistrict.fr",
 "Crimea24.ru",
@@ -1624,7 +1630,5 @@
 "vijuTV1000russkoe.ru",
 "zenith.fr"
 ],
-"hata": {
-"cctv9": 1
-}
+"hata": {}
 }

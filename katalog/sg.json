@@ -1,7 +1,7 @@
 {
  "ulke": "sg",
  "ad": "Singapur",
- "guncelleme": "2026-11-23",
+ "guncelleme": "2026-11-30",
  "kanallar": [
   {
    "id": "sg-cnaoriginalssg",
@@ -60,6 +60,20 @@
    ]
   },
   {
+   "id": "sg-zoomoosg",
+   "ad": "ZooMoo",
+   "alt": "kids",
+   "ulke": "sg",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/ciTJrnl.png",
+   "iptv": [
+    "ZooMoo.sg"
+   ],
+   "url": [
+    "http://168.196.127.137:6001/play/a03k/index.m3u8"
+   ]
+  },
+  {
    "id": "sg-asianfoodnetworksg",
    "ad": "Asian Food Network",
    "alt": "cooking",
@@ -74,17 +88,31 @@
    ]
   },
   {
-   "id": "sg-zoomoosg",
-   "ad": "ZooMoo",
-   "alt": "kids",
+   "id": "sg-cnainternationalsg",
+   "ad": "CNA International",
+   "alt": "news",
    "ulke": "sg",
    "kalite": "FHD",
-   "logo": "https://i.imgur.com/ciTJrnl.png",
+   "logo": "https://i.imgur.com/xWglicB.png",
    "iptv": [
-    "ZooMoo.sg"
+    "CNAInternational.sg"
    ],
    "url": [
-    "http://168.196.127.137:6001/play/a03k/index.m3u8"
+    "https://freem3u.xyz/api/live/play.m3u8?vid=112"
+   ]
+  },
+  {
+   "id": "sg-nickelodeonasiasg",
+   "ad": "Nickelodeon Asia",
+   "alt": "kids",
+   "ulke": "sg",
+   "kalite": "HD",
+   "logo": "https://i.imgur.com/E84jnP8.png",
+   "iptv": [
+    "NickelodeonAsia.sg"
+   ],
+   "url": [
+    "http://103.165.207.108:8000/play/a00v/index.m3u8"
    ]
   }
  ]

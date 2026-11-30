@@ -1,22 +1,8 @@
 {
  "ulke": "vn",
  "ad": "Vietnam",
- "guncelleme": "2026-11-23",
+ "guncelleme": "2026-11-30",
  "kanallar": [
-  {
-   "id": "vn-dongnaitv1vn",
-   "ad": "Dong Nai TV 1",
-   "alt": "news, general",
-   "ulke": "vn",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/oQyioVa.png",
-   "iptv": [
-    "DongNaiTV1.vn"
-   ],
-   "url": [
-    "https://freem3u.xyz/api/live/play.m3u8?vid=53"
-   ]
-  },
   {
    "id": "vn-vinhlongtv5vn",
    "ad": "Vinh Long TV 5",
@@ -169,6 +155,20 @@
    ],
    "url": [
     "https://streaming.thainguyentv.vn/hls/livestream.m3u8"
+   ]
+  },
+  {
+   "id": "vn-htv9vn",
+   "ad": "HTV9",
+   "alt": "news, general",
+   "ulke": "vn",
+   "kalite": "FHD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bf/HTV9_logo.webp",
+   "iptv": [
+    "HTV9.vn"
+   ],
+   "url": [
+    "https://freem3u.xyz/api/live/play.m3u8?vid=194"
    ]
   }
  ]

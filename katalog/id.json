@@ -1,7 +1,7 @@
 {
  "ulke": "id",
  "ad": "Endonezya",
- "guncelleme": "2026-11-23",
+ "guncelleme": "2026-11-30",
  "kanallar": [
   {
    "id": "id-btvid",
@@ -74,6 +74,34 @@
    ]
   },
   {
+   "id": "id-balikpapantvid",
+   "ad": "Balikpapan TV",
+   "alt": "general",
+   "ulke": "id",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/P3whqna.png",
+   "iptv": [
+    "BalikpapanTV.id"
+   ],
+   "url": [
+    "http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "id-dhohotvid",
+   "ad": "Dhoho TV",
+   "alt": "general",
+   "ulke": "id",
+   "kalite": "HD",
+   "logo": "https://i.imgur.com/4Khyyfh.png",
+   "iptv": [
+    "DhohoTV.id"
+   ],
+   "url": [
+    "https://dhohotv.siar.us/dhohotv/live/playlist.m3u8"
+   ]
+  },
+  {
    "id": "id-jtvid",
    "ad": "JTV",
    "alt": "general",
@@ -116,48 +144,6 @@
    ]
   },
   {
-   "id": "id-ficomchannelid",
-   "ad": "Ficom Channel",
-   "alt": "entertainment",
-   "ulke": "id",
-   "kalite": "HD",
-   "logo": "https://i.imgur.com/KMEf0Cc.png",
-   "iptv": [
-    "FicomChannel.id"
-   ],
-   "url": [
-    "https://v3.siar.us/ficomchannel/live/playlist.m3u8"
-   ]
-  },
-  {
-   "id": "id-balikpapantvid",
-   "ad": "Balikpapan TV",
-   "alt": "general",
-   "ulke": "id",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/P3whqna.png",
-   "iptv": [
-    "BalikpapanTV.id"
-   ],
-   "url": [
-    "http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8"
-   ]
-  },
-  {
-   "id": "id-dhohotvid",
-   "ad": "Dhoho TV",
-   "alt": "general",
-   "ulke": "id",
-   "kalite": "HD",
-   "logo": "https://i.imgur.com/4Khyyfh.png",
-   "iptv": [
-    "DhohoTV.id"
-   ],
-   "url": [
-    "https://dhohotv.siar.us/dhohotv/live/playlist.m3u8"
-   ]
-  },
-  {
    "id": "id-yoyinternationalid",
    "ad": "YOY International",
    "alt": "general",
@@ -169,6 +155,20 @@
    ],
    "url": [
     "https://gist.githubusercontent.com/iptvonlinetv/8a6b2f12e5e968537378f1245cea02c9/raw/78bf84476f8e24cc8ea9d5ac24855078c61b18db/udp305.575.530:3030.m3u8"
+   ]
+  },
+  {
+   "id": "id-mojiid",
+   "ad": "Moji",
+   "alt": "general",
+   "ulke": "id",
+   "kalite": "SD",
+   "logo": "https://i.imgur.com/mM9zapJ.png",
+   "iptv": [
+    "Moji.id"
+   ],
+   "url": [
+    "https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8"
    ]
   }
  ]

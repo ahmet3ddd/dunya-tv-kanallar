@@ -1,7 +1,7 @@
 {
  "ulke": "kz",
  "ad": "Kazakistan",
- "guncelleme": "2026-11-23",
+ "guncelleme": "2026-11-30",
  "kanallar": [
   {
    "id": "kz-silkwaykz",
@@ -15,48 +15,6 @@
    ],
    "url": [
     "https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8"
-   ]
-  },
-  {
-   "id": "kz-nickelodeonciskz",
-   "ad": "Nickelodeon CIS",
-   "alt": "kids",
-   "ulke": "kz",
-   "kalite": "FHD",
-   "logo": "https://commons.wikimedia.org/wiki/File:Short_Nick_2023.png",
-   "iptv": [
-    "NickelodeonCIS.kz"
-   ],
-   "url": [
-    "https://stream8.cinerama.uz/1500/playlist.m3u8"
-   ]
-  },
-  {
-   "id": "kz-rikatvkz",
-   "ad": "Rika TV",
-   "alt": "general",
-   "ulke": "kz",
-   "kalite": "SD",
-   "logo": "https://i.imgur.com/KJHWZ3B.png",
-   "iptv": [
-    "RikaTV.kz"
-   ],
-   "url": [
-    "https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8"
-   ]
-  },
-  {
-   "id": "kz-qazaqstaninternationalkz",
-   "ad": "Qazaqstan International",
-   "alt": "general",
-   "ulke": "kz",
-   "kalite": "FHD",
-   "logo": "https://cdn.qazaqstan.tv/qazaqstan.png?w=420&h=196&format=png&resize=aspectfill&g=centeralt=",
-   "iptv": [
-    "QazaqstanInternational.kz"
-   ],
-   "url": [
-    "https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8"
    ]
   },
   {
@@ -85,6 +43,34 @@
    ],
    "url": [
     "https://ulytau.tv/hls/master.m3u8"
+   ]
+  },
+  {
+   "id": "kz-rikatvkz",
+   "ad": "Rika TV",
+   "alt": "general",
+   "ulke": "kz",
+   "kalite": "SD",
+   "logo": "https://i.imgur.com/KJHWZ3B.png",
+   "iptv": [
+    "RikaTV.kz"
+   ],
+   "url": [
+    "https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "kz-balapankz",
+   "ad": "Balapan",
+   "alt": "kids",
+   "ulke": "kz",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/2o5T0gi.png",
+   "iptv": [
+    "Balapan.kz"
+   ],
+   "url": [
+    "https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8"
    ]
   }
  ]

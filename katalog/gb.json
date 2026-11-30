@@ -1,7 +1,7 @@
 {
  "ulke": "gb",
  "ad": "İngiltere",
- "guncelleme": "2026-11-23",
+ "guncelleme": "2026-11-30",
  "kanallar": [
   {
    "id": "gb-cnbcukuk",
@@ -15,6 +15,20 @@
    ],
    "url": [
     "https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "gb-gbnewsuk",
+   "ad": "GB News",
+   "alt": "news",
+   "ulke": "gb",
+   "kalite": "FHD",
+   "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/35/GB_News_Logo.svg/960px-GB_News_Logo.svg.png",
+   "iptv": [
+    "GBNews.uk"
+   ],
+   "url": [
+    "https://amg01076-lightning-amg01076c7-lg-gb-2019.playouts.now.amagi.tv/playlist/amg01076-lightning-gbnews-lggb/playlist.m3u8"
    ]
   },
   {
@@ -155,20 +169,6 @@
    ],
    "url": [
     "https://manatv.akamaized.net/120723/smil:magnavision.smil/playlist.m3u8"
-   ]
-  },
-  {
-   "id": "gb-gbnewsuk",
-   "ad": "GB News",
-   "alt": "news",
-   "ulke": "gb",
-   "kalite": "FHD",
-   "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/35/GB_News_Logo.svg/960px-GB_News_Logo.svg.png",
-   "iptv": [
-    "GBNews.uk"
-   ],
-   "url": [
-    "https://amg01076-lightning-amg01076c7-lg-gb-2019.playouts.now.amagi.tv/playlist/amg01076-lightning-gbnews-lggb/playlist.m3u8"
    ]
   }
  ]
