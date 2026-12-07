@@ -1,7 +1,7 @@
 {
  "ulke": "hu",
  "ad": "Macaristan",
- "guncelleme": "2026-11-30",
+ "guncelleme": "2026-12-07",
  "kanallar": [
   {
    "id": "hu-hevizitvhu",
@@ -135,7 +135,7 @@
    "alt": "movies",
    "ulke": "hu",
    "kalite": "FHD",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Max4_logo.png/960px-Max4_logo.png",
+   "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bd/Max4_2026.svg/revision/latest?cb=20260903131009",
    "iptv": [
     "MAX4.hu"
    ],

@@ -1,7 +1,7 @@
 {
  "ulke": "at",
  "ad": "Avusturya",
- "guncelleme": "2026-11-30",
+ "guncelleme": "2026-12-07",
  "kanallar": [
   {
    "id": "at-orfiiiat",
@@ -113,20 +113,6 @@
    ],
    "url": [
     "https://60efd7a2b4d02.streamlock.net/a_steiermark/ngrp:livestream_all/playlist.m3u8"
-   ]
-  },
-  {
-   "id": "at-servustvat",
-   "ad": "ServusTV",
-   "alt": "movies",
-   "ulke": "at",
-   "kalite": "SD",
-   "logo": "https://i.imgur.com/6W637Gn.png",
-   "iptv": [
-    "ServusTV.at"
-   ],
-   "url": [
-    "https://s6.hopslan.com/servuz1/index.m3u8"
    ]
   }
  ]

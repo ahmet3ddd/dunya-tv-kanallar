@@ -1,7 +1,7 @@
 {
  "ulke": "kz",
  "ad": "Kazakistan",
- "guncelleme": "2026-11-30",
+ "guncelleme": "2026-12-07",
  "kanallar": [
   {
    "id": "kz-silkwaykz",
@@ -46,6 +46,20 @@
    ]
   },
   {
+   "id": "kz-balapankz",
+   "ad": "Balapan",
+   "alt": "kids",
+   "ulke": "kz",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/2o5T0gi.png",
+   "iptv": [
+    "Balapan.kz"
+   ],
+   "url": [
+    "https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8"
+   ]
+  },
+  {
    "id": "kz-rikatvkz",
    "ad": "Rika TV",
    "alt": "general",
@@ -60,17 +74,31 @@
    ]
   },
   {
-   "id": "kz-balapankz",
-   "ad": "Balapan",
-   "alt": "kids",
+   "id": "kz-abaitvkz",
+   "ad": "Abai TV",
+   "alt": "culture",
    "ulke": "kz",
    "kalite": "FHD",
-   "logo": "https://i.imgur.com/2o5T0gi.png",
+   "logo": "https://i.imgur.com/Nw2R7Dq.png",
    "iptv": [
-    "Balapan.kz"
+    "AbaiTV.kz"
    ],
    "url": [
-    "https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8"
+    "https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "kz-jibekjolykz",
+   "ad": "Jibek Joly",
+   "alt": "general",
+   "ulke": "kz",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/SqyXtgK.png",
+   "iptv": [
+    "JibekJoly.kz"
+   ],
+   "url": [
+    "https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8"
    ]
   }
  ]

@@ -1,23 +1,23 @@
 {
- "guncelleme": "2026-11-30",
+ "guncelleme": "2026-12-07",
  "ulkeler": [
   {
    "kod": "us",
    "ad": "ABD",
    "adet": 12,
-   "tum": 916
+   "tum": 927
   },
   {
    "kod": "de",
    "ad": "Almanya",
    "adet": 12,
-   "tum": 137
+   "tum": 127
   },
   {
    "kod": "ar",
    "ad": "Arjantin",
    "adet": 12,
-   "tum": 129
+   "tum": 131
   },
   {
    "kod": "au",
@@ -28,68 +28,74 @@
   {
    "kod": "at",
    "ad": "Avusturya",
-   "adet": 9,
-   "tum": 26
+   "adet": 8,
+   "tum": 25
   },
   {
    "kod": "ae",
    "ad": "BAE",
    "adet": 12,
-   "tum": 34
+   "tum": 35
   },
   {
    "kod": "be",
    "ad": "Belçika",
-   "adet": 6,
-   "tum": 20
+   "adet": 7,
+   "tum": 21
   },
   {
    "kod": "br",
    "ad": "Brezilya",
    "adet": 12,
-   "tum": 157
+   "tum": 151
   },
   {
    "kod": "bg",
    "ad": "Bulgaristan",
    "adet": 12,
-   "tum": 22
+   "tum": 24
+  },
+  {
+   "kod": "dz",
+   "ad": "Cezayir",
+   "adet": 5,
+   "tum": 6
   },
   {
    "kod": "id",
    "ad": "Endonezya",
-   "adet": 12,
-   "tum": 46
+   "adet": 9,
+   "tum": 40
   },
   {
    "kod": "ma",
    "ad": "Fas",
    "adet": 7,
-   "tum": 9
+   "tum": 8
   },
   {
    "kod": "fi",
    "ad": "Finlandiya",
    "adet": 8,
-   "tum": 19
+   "tum": 18
   },
   {
    "kod": "kr",
    "ad": "Güney Kore",
    "adet": 9,
-   "tum": 49
+   "tum": 47
   },
   {
    "kod": "in",
    "ad": "Hindistan",
    "adet": 12,
-   "tum": 726
+   "tum": 717
   },
   {
    "kod": "nl",
    "ad": "Hollanda",
    "adet": 12,
-   "tum": 99
+   "tum": 97
   },
   {
    "kod": "ca",
@@ -101,43 +107,43 @@
    "kod": "qa",
    "ad": "Katar",
    "adet": 11,
-   "tum": 14
+   "tum": 13
   },
   {
    "kod": "kz",
    "ad": "Kazakistan",
-   "adet": 5,
-   "tum": 9
+   "adet": 7,
+   "tum": 11
   },
   {
    "kod": "hu",
    "ad": "Macaristan",
    "adet": 12,
-   "tum": 45
+   "tum": 46
   },
   {
    "kod": "mx",
    "ad": "Meksika",
    "adet": 12,
-   "tum": 91
+   "tum": 97
   },
   {
    "kod": "eg",
    "ad": "Mısır",
-   "adet": 10,
+   "adet": 9,
    "tum": 13
   },
   {
    "kod": "pk",
    "ad": "Pakistan",
    "adet": 8,
-   "tum": 37
+   "tum": 36
   },
   {
    "kod": "pl",
    "ad": "Polonya",
    "adet": 12,
-   "tum": 122
+   "tum": 124
   },
   {
    "kod": "pt",
@@ -149,13 +155,13 @@
    "kod": "ro",
    "ad": "Romanya",
    "adet": 12,
-   "tum": 157
+   "tum": 172
   },
   {
    "kod": "sg",
    "ad": "Singapur",
-   "adet": 8,
-   "tum": 10
+   "adet": 7,
+   "tum": 8
   },
   {
    "kod": "sa",
@@ -167,61 +173,61 @@
    "kod": "th",
    "ad": "Tayland",
    "adet": 12,
-   "tum": 58
+   "tum": 57
   },
   {
    "kod": "tr",
    "ad": "Türkiye",
    "adet": 12,
-   "tum": 112
+   "tum": 118
   },
   {
    "kod": "ua",
    "ad": "Ukrayna",
    "adet": 12,
-   "tum": 48
+   "tum": 46
   },
   {
    "kod": "vn",
    "ad": "Vietnam",
    "adet": 12,
-   "tum": 63
+   "tum": 68
   },
   {
    "kod": "gr",
    "ad": "Yunanistan",
    "adet": 12,
-   "tum": 52
+   "tum": 61
   },
   {
    "kod": "cz",
    "ad": "Çekya",
    "adet": 12,
-   "tum": 59
+   "tum": 58
   },
   {
    "kod": "gb",
    "ad": "İngiltere",
    "adet": 12,
-   "tum": 115
+   "tum": 120
   },
   {
    "kod": "es",
    "ad": "İspanya",
    "adet": 12,
-   "tum": 135
+   "tum": 147
   },
   {
    "kod": "il",
    "ad": "İsrail",
    "adet": 12,
-   "tum": 34
+   "tum": 35
   },
   {
    "kod": "ch",
    "ad": "İsviçre",
-   "adet": 5,
-   "tum": 15
+   "adet": 7,
+   "tum": 18
   },
   {
    "kod": "it",
@@ -231,57 +237,57 @@
   }
  ],
  "tum": {
-  "cn": 57,
-  "jp": 12,
-  "ru": 259,
+  "cn": 65,
+  "jp": 13,
+  "ru": 264,
   "fr": 133,
-  "tr": 112,
-  "de": 137,
-  "gb": 115,
-  "us": 916,
+  "tr": 118,
+  "de": 127,
+  "gb": 120,
+  "us": 927,
   "it": 183,
-  "es": 135,
-  "kr": 49,
-  "in": 726,
-  "qa": 14,
-  "ae": 34,
+  "es": 147,
+  "kr": 47,
+  "in": 717,
+  "qa": 13,
+  "ae": 35,
   "sa": 44,
   "eg": 13,
-  "gr": 52,
-  "nl": 99,
+  "gr": 61,
+  "nl": 97,
   "pt": 29,
-  "br": 157,
-  "ar": 129,
-  "mx": 91,
+  "br": 151,
+  "ar": 131,
+  "mx": 97,
   "ca": 97,
   "au": 21,
-  "pl": 122,
-  "ua": 48,
+  "pl": 124,
+  "ua": 46,
   "az": 11,
-  "kz": 9,
-  "uz": 1,
-  "ir": 37,
-  "pk": 37,
-  "id": 46,
-  "th": 58,
-  "vn": 63,
-  "se": 5,
-  "no": 3,
-  "ch": 15,
-  "at": 26,
-  "be": 20,
-  "tw": 11,
+  "kz": 11,
+  "uz": 3,
+  "ir": 38,
+  "pk": 36,
+  "id": 40,
+  "th": 57,
+  "vn": 68,
+  "se": 8,
+  "no": 4,
+  "ch": 18,
+  "at": 25,
+  "be": 21,
+  "tw": 10,
   "hk": 4,
-  "sg": 10,
-  "il": 34,
-  "ro": 157,
-  "bg": 22,
-  "hu": 45,
-  "cz": 59,
-  "fi": 19,
-  "dk": 5,
+  "sg": 8,
+  "il": 35,
+  "ro": 172,
+  "bg": 24,
+  "hu": 46,
+  "cz": 58,
+  "fi": 18,
+  "dk": 17,
   "ie": 2,
-  "ma": 9,
-  "dz": 3
+  "ma": 8,
+  "dz": 6
  }
 }

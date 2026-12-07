@@ -1,7 +1,7 @@
 {
  "ulke": "it",
  "ad": "İtalya",
- "guncelleme": "2026-11-30",
+ "guncelleme": "2026-12-07",
  "kanallar": [
   {
    "id": "it-rainews24it",
@@ -15,20 +15,6 @@
    ],
    "url": [
     "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8"
-   ]
-  },
-  {
-   "id": "it-etnaespressochannelit",
-   "ad": "Etna Espresso Channel",
-   "alt": "news",
-   "ulke": "it",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/lSI5QgV.png",
-   "iptv": [
-    "EtnaEspressoChannel.it"
-   ],
-   "url": [
-    "https://5db313b643fd8.streamlock.net/Etnachannelponte/Etnachannelponte/playlist.m3u8"
    ]
   },
   {
@@ -169,6 +155,20 @@
    ],
    "url": [
     "https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "it-liratvit",
+   "ad": "Lira TV",
+   "alt": "news",
+   "ulke": "it",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/sC9ELuY.jpg",
+   "iptv": [
+    "LiraTV.it"
+   ],
+   "url": [
+    "https://a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/playlist.m3u8"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "ulke": "ca",
  "ad": "Kanada",
- "guncelleme": "2026-11-30",
+ "guncelleme": "2026-12-07",
  "kanallar": [
   {
    "id": "ca-hamdardtvca",
@@ -88,20 +88,6 @@
    ]
   },
   {
-   "id": "ca-totalcrimeca",
-   "ad": "Total Crime",
-   "alt": "documentary",
-   "ulke": "ca",
-   "kalite": "FHD",
-   "logo": "https://images.pluto.tv/channels/62e93b8eb8e02600071f8b1d/colorLogoPNG_1731000193486.png",
-   "iptv": [
-    "TotalCrime.ca"
-   ],
-   "url": [
-    "https://aegis-cloudfront-1.tubi.video/b062c287-a170-47df-99e4-f5dcd441ee59/playlist.m3u8"
-   ]
-  },
-  {
    "id": "ca-cmalayalamtvca",
    "ad": "C Malayalam TV",
    "alt": "culture",
@@ -169,6 +155,20 @@
    ],
    "url": [
     "http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "ca-cbcnewsnetworkca",
+   "ad": "CBC News Network",
+   "alt": "news",
+   "ulke": "ca",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/SjTdhvJ.png",
+   "iptv": [
+    "CBCNewsNetwork.ca"
+   ],
+   "url": [
+    "https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8"
    ]
   }
  ]

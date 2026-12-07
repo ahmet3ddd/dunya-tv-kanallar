@@ -1,7 +1,7 @@
 {
  "ulke": "ar",
  "ad": "Arjantin",
- "guncelleme": "2026-11-30",
+ "guncelleme": "2026-12-07",
  "kanallar": [
   {
    "id": "ar-canal26ar",
@@ -74,6 +74,34 @@
    ]
   },
   {
+   "id": "ar-canal12venadotuertoar",
+   "ad": "Canal 12 Venado Tuerto",
+   "alt": "general",
+   "ulke": "ar",
+   "kalite": "HD",
+   "logo": "https://i.imgur.com/b93YC0V.jpeg",
+   "iptv": [
+    "Canal12VenadoTuerto.ar"
+   ],
+   "url": [
+    "https://nd106.republicaservers.com:4433/hls/diegologonitv/index.m3u8"
+   ]
+  },
+  {
+   "id": "ar-canal2gualeguayar",
+   "ad": "Canal 2 Gualeguay",
+   "alt": "general",
+   "ulke": "ar",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/TOlncyp.png",
+   "iptv": [
+    "Canal2Gualeguay.ar"
+   ],
+   "url": [
+    "https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8"
+   ]
+  },
+  {
    "id": "ar-canal7neuquenar",
    "ad": "Canal 7 Neuquen",
    "alt": "general",
@@ -141,34 +169,6 @@
    ],
    "url": [
     "http://204.199.3.2/.m3u8"
-   ]
-  },
-  {
-   "id": "ar-canal12venadotuertoar",
-   "ad": "Canal 12 Venado Tuerto",
-   "alt": "general",
-   "ulke": "ar",
-   "kalite": "HD",
-   "logo": "https://i.imgur.com/b93YC0V.jpeg",
-   "iptv": [
-    "Canal12VenadoTuerto.ar"
-   ],
-   "url": [
-    "https://nd106.republicaservers.com:4433/hls/diegologonitv/index.m3u8"
-   ]
-  },
-  {
-   "id": "ar-canal2gualeguayar",
-   "ad": "Canal 2 Gualeguay",
-   "alt": "general",
-   "ulke": "ar",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/TOlncyp.png",
-   "iptv": [
-    "Canal2Gualeguay.ar"
-   ],
-   "url": [
-    "https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8"
    ]
   }
  ]

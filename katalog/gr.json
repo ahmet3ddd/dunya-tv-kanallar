@@ -1,7 +1,7 @@
 {
  "ulke": "gr",
  "ad": "Yunanistan",
- "guncelleme": "2026-11-30",
+ "guncelleme": "2026-12-07",
  "kanallar": [
   {
    "id": "gr-astratvgr",
@@ -88,20 +88,6 @@
    ]
   },
   {
-   "id": "gr-centertvgr",
-   "ad": "Center TV",
-   "alt": "general",
-   "ulke": "gr",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/52JW71Q.png",
-   "iptv": [
-    "CenterTV.gr"
-   ],
-   "url": [
-    "https://eu1.streams.gr:8081/centertv/index.m3u8"
-   ]
-  },
-  {
    "id": "gr-enachannelgr",
    "ad": "ENA Channel",
    "alt": "general",
@@ -169,6 +155,20 @@
    ],
    "url": [
     "https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "gr-starkentrikiselladasgr",
+   "ad": "Star Kentrikis Elladas",
+   "alt": "general, news",
+   "ulke": "gr",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/ZBt6beo.png",
+   "iptv": [
+    "StarKentrikisElladas.gr"
+   ],
+   "url": [
+    "https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "ulke": "de",
  "ad": "Almanya",
- "guncelleme": "2026-11-30",
+ "guncelleme": "2026-12-07",
  "kanallar": [
   {
    "id": "de-dwde",
@@ -88,20 +88,6 @@
    ]
   },
   {
-   "id": "de-kabeleinsdokude",
-   "ad": "kabel eins Doku",
-   "alt": "documentary",
-   "ulke": "de",
-   "kalite": "SD",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Kabel_eins_Doku_Logo_2016.svg/960px-Kabel_eins_Doku_Logo_2016.svg.png",
-   "iptv": [
-    "kabeleinsDoku.de"
-   ],
-   "url": [
-    "https://s6.hopslan.com/dokuX/index.m3u8"
-   ]
-  },
-  {
    "id": "de-kulturmdde",
    "ad": "KulturMD",
    "alt": "culture",
@@ -169,6 +155,20 @@
    ],
    "url": [
     "http://58bd5b7a98e04.streamlock.net/medienasa-live/mdf1_high/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "de-niederbayerntvdeggendorf",
+   "ad": "Niederbayern TV Deggendorf & Straubing",
+   "alt": "general",
+   "ulke": "de",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/mAaIh3C.png",
+   "iptv": [
+    "NiederbayernTVDeggendorfStraubing.de"
+   ],
+   "url": [
+    "https://stream03.welocal.stream/stream/fhd-nbydeggendorf_99148/ngrp:stream_all/index.m3u8"
    ]
   }
  ]
