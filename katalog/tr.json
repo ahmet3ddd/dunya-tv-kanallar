@@ -1,8 +1,36 @@
 {
  "ulke": "tr",
  "ad": "Türkiye",
- "guncelleme": "2026-12-07",
+ "guncelleme": "2026-12-14",
  "kanallar": [
+  {
+   "id": "tr-anewstr",
+   "ad": "A News",
+   "alt": "news",
+   "ulke": "tr",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/6tWCzTp.png",
+   "iptv": [
+    "ANews.tr"
+   ],
+   "url": [
+    "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8"
+   ]
+  },
+  {
+   "id": "tr-aparatr",
+   "ad": "A Para",
+   "alt": "news",
+   "ulke": "tr",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/GjHnq0c.png",
+   "iptv": [
+    "APara.tr"
+   ],
+   "url": [
+    "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8"
+   ]
+  },
   {
    "id": "tr-cnnturktr",
    "ad": "CNN Turk",
@@ -141,34 +169,6 @@
    ],
    "url": [
     "https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8"
-   ]
-  },
-  {
-   "id": "tr-anewstr",
-   "ad": "A News",
-   "alt": "news",
-   "ulke": "tr",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/6tWCzTp.png",
-   "iptv": [
-    "ANews.tr"
-   ],
-   "url": [
-    "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8"
-   ]
-  },
-  {
-   "id": "tr-aparatr",
-   "ad": "A Para",
-   "alt": "news",
-   "ulke": "tr",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/GjHnq0c.png",
-   "iptv": [
-    "APara.tr"
-   ],
-   "url": [
-    "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8"
    ]
   }
  ]

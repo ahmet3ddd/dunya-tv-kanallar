@@ -1,7 +1,7 @@
 {
  "ulke": "dz",
  "ad": "Cezayir",
- "guncelleme": "2026-12-07",
+ "guncelleme": "2026-12-14",
  "kanallar": [
   {
    "id": "dz-ennahartvdz",
@@ -71,6 +71,62 @@
    ],
    "url": [
     "http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "dz-echorouknewsdz",
+   "ad": "Echorouk News",
+   "alt": "news",
+   "ulke": "dz",
+   "kalite": "FHD",
+   "logo": "https://i.dzs.cloud/www.echoroukonline.com/wp-content/uploads/2021/03/e_646741388.jpg",
+   "iptv": [
+    "EchoroukNews.dz"
+   ],
+   "url": [
+    "http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8"
+   ]
+  },
+  {
+   "id": "dz-bahiatvdz",
+   "ad": "Bahia TV",
+   "alt": "general",
+   "ulke": "dz",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/RvfNxIw.png",
+   "iptv": [
+    "BahiaTV.dz"
+   ],
+   "url": [
+    "http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8"
+   ]
+  },
+  {
+   "id": "dz-onetvdz",
+   "ad": "One TV",
+   "alt": "entertainment",
+   "ulke": "dz",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/wluVKm3.png",
+   "iptv": [
+    "OneTV.dz"
+   ],
+   "url": [
+    "http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8"
+   ]
+  },
+  {
+   "id": "dz-4kidstvdz",
+   "ad": "4Kids TV",
+   "alt": "kids",
+   "ulke": "dz",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/507piHp.png",
+   "iptv": [
+    "4KidsTV.dz"
+   ],
+   "url": [
+    "http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8"
    ]
   }
  ]

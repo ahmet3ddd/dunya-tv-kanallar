@@ -1,7 +1,7 @@
 {
  "ulke": "gb",
  "ad": "İngiltere",
- "guncelleme": "2026-12-07",
+ "guncelleme": "2026-12-14",
  "kanallar": [
   {
    "id": "gb-cnbcukuk",
@@ -158,17 +158,17 @@
    ]
   },
   {
-   "id": "gb-magnavisiontvuk",
-   "ad": "Magnavision TV",
-   "alt": "entertainment",
+   "id": "gb-bbcnewsuk",
+   "ad": "BBC News",
+   "alt": "news",
    "ulke": "gb",
-   "kalite": "HD",
-   "logo": "https://i.imgur.com/mUHixbi.png",
+   "kalite": "FHD",
+   "logo": "https://dtil.tmsimg.com/assets/s158142_ld_h15_aa.png?lock=720x540",
    "iptv": [
-    "MagnavisionTV.uk"
+    "BBCNews.uk"
    ],
    "url": [
-    "https://manatv.akamaized.net/120723/smil:magnavision.smil/playlist.m3u8"
+    "http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8"
    ]
   }
  ]

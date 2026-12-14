@@ -1,8 +1,22 @@
 {
  "ulke": "es",
  "ad": "İspanya",
- "guncelleme": "2026-12-07",
+ "guncelleme": "2026-12-14",
  "kanallar": [
+  {
+   "id": "es-3catinfoes",
+   "ad": "3CatInfo",
+   "alt": "news, public",
+   "ulke": "es",
+   "kalite": "FHD",
+   "logo": "https://statics.3cat.cat/img/logos/3CatInfo_negre.svg",
+   "iptv": [
+    "3CatInfo.es"
+   ],
+   "url": [
+    "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8"
+   ]
+  },
   {
    "id": "es-trailerses",
    "ad": "Trailers",
@@ -57,20 +71,6 @@
    ],
    "url": [
     "https://cdn3.wowza.com/1/RERMR282dnU5eE5Z/OHY0dVFs/hls/live/playlist.m3u8"
-   ]
-  },
-  {
-   "id": "es-arabitves",
-   "ad": "Arabi TV",
-   "alt": "general",
-   "ulke": "es",
-   "kalite": "FHD",
-   "logo": "https://i.ibb.co/9Vp9Ghg/LOGO-WEB-ARABI-TV-3.png",
-   "iptv": [
-    "ArabiTV.es"
-   ],
-   "url": [
-    "https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8"
    ]
   },
   {
@@ -158,17 +158,17 @@
    ]
   },
   {
-   "id": "es-3catinfoes",
-   "ad": "3CatInfo",
-   "alt": "news, public",
+   "id": "es-almeria24htves",
+   "ad": "Almeria 24h TV",
+   "alt": "news",
    "ulke": "es",
    "kalite": "FHD",
-   "logo": "https://statics.3cat.cat/img/logos/3CatInfo_negre.svg",
+   "logo": "https://i.imgur.com/GFjWtrV.png",
    "iptv": [
-    "3CatInfo.es"
+    "Almeria24hTV.es"
    ],
    "url": [
-    "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8"
+    "https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8"
    ]
   }
  ]

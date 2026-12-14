@@ -1,7 +1,7 @@
 {
  "ulke": "pl",
  "ad": "Polonya",
- "guncelleme": "2026-12-07",
+ "guncelleme": "2026-12-14",
  "kanallar": [
   {
    "id": "pl-superexpresstvpl",
@@ -29,20 +29,6 @@
    ],
    "url": [
     "http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8"
-   ]
-  },
-  {
-   "id": "pl-btb3pl",
-   "ad": "BTB 3",
-   "alt": "general",
-   "ulke": "pl",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/Z193940.png",
-   "iptv": [
-    "BTB3.pl"
-   ],
-   "url": [
-    "https://emisja3.btb.j00r.us/iptv/session/3/live.m3u8"
    ]
   },
   {
@@ -169,6 +155,20 @@
    ],
    "url": [
     "http://185.227.34.179:8080/disco-polo-music/index.m3u8"
+   ]
+  },
+  {
+   "id": "pl-euronewspl",
+   "ad": "Euronews",
+   "alt": "news",
+   "ulke": "pl",
+   "kalite": "HD",
+   "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg",
+   "iptv": [
+    "Euronews.pl"
+   ],
+   "url": [
+    "https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8"
    ]
   }
  ]

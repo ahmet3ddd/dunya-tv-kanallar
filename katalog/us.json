@@ -1,7 +1,7 @@
 {
  "ulke": "us",
  "ad": "ABD",
- "guncelleme": "2026-12-07",
+ "guncelleme": "2026-12-14",
  "kanallar": [
   {
    "id": "us-cnninternationalus",
@@ -102,20 +102,6 @@
    ]
   },
   {
-   "id": "us-foxnewschannelus",
-   "ad": "Fox News Channel",
-   "alt": "news",
-   "ulke": "us",
-   "kalite": "SD",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png",
-   "iptv": [
-    "FoxNewsChannel.us"
-   ],
-   "url": [
-    "https://tvsen6.aynaott.com/foxnews/index.m3u8"
-   ]
-  },
-  {
    "id": "us-livenowfromfoxus",
    "ad": "LiveNOW from FOX",
    "alt": "news",
@@ -169,6 +155,20 @@
    ],
    "url": [
     "https://n1ottesorkatv.akamaized.net/hls/live/2113795/Live_1/index.m3u8"
+   ]
+  },
+  {
+   "id": "us-abcnewslive1us",
+   "ad": "ABC News Live 1",
+   "alt": "news",
+   "ulke": "us",
+   "kalite": "FHD",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
+   "iptv": [
+    "ABCNewsLive1.us"
+   ],
+   "url": [
+    "https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8"
    ]
   }
  ]

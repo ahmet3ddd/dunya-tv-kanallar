@@ -1,7 +1,7 @@
 {
  "ulke": "gr",
  "ad": "Yunanistan",
- "guncelleme": "2026-12-07",
+ "guncelleme": "2026-12-14",
  "kanallar": [
   {
    "id": "gr-astratvgr",
@@ -43,6 +43,20 @@
    ],
    "url": [
     "https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8"
+   ]
+  },
+  {
+   "id": "gr-starkentrikiselladasgr",
+   "ad": "Star Kentrikis Elladas",
+   "alt": "general, news",
+   "ulke": "gr",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/ZBt6beo.png",
+   "iptv": [
+    "StarKentrikisElladas.gr"
+   ],
+   "url": [
+    "https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8"
    ]
   },
   {
@@ -135,7 +149,7 @@
    "alt": "general",
    "ulke": "gr",
    "kalite": "FHD",
-   "logo": "https://kontrachannel.gr/images/kontrachannel24.png",
+   "logo": "https://kontrachannel.gr/wp-content/uploads/2026/09/kontrachannel24.png",
    "iptv": [
     "KontraChannel.gr"
    ],
@@ -155,20 +169,6 @@
    ],
    "url": [
     "https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8"
-   ]
-  },
-  {
-   "id": "gr-starkentrikiselladasgr",
-   "ad": "Star Kentrikis Elladas",
-   "alt": "general, news",
-   "ulke": "gr",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/ZBt6beo.png",
-   "iptv": [
-    "StarKentrikisElladas.gr"
-   ],
-   "url": [
-    "https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8"
    ]
   }
  ]

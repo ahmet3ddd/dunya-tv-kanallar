@@ -1,8 +1,22 @@
 {
  "ulke": "ma",
  "ad": "Fas",
- "guncelleme": "2026-12-07",
+ "guncelleme": "2026-12-14",
  "kanallar": [
+  {
+   "id": "ma-medi1tvafriquema",
+   "ad": "Medi1TV Afrique",
+   "alt": "news",
+   "ulke": "ma",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/a20DHnj.png",
+   "iptv": [
+    "Medi1TVAfrique.ma"
+   ],
+   "url": [
+    "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8"
+   ]
+  },
   {
    "id": "ma-medi1tvarabicma",
    "ad": "Medi1TV Arabic",
@@ -85,20 +99,6 @@
    ],
    "url": [
     "http://185.9.2.18/chid_218/index.m3u8"
-   ]
-  },
-  {
-   "id": "ma-medi1tvafriquema",
-   "ad": "Medi1TV Afrique",
-   "alt": "news",
-   "ulke": "ma",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/a20DHnj.png",
-   "iptv": [
-    "Medi1TVAfrique.ma"
-   ],
-   "url": [
-    "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8"
    ]
   }
  ]

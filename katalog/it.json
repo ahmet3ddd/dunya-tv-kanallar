@@ -1,8 +1,22 @@
 {
  "ulke": "it",
  "ad": "İtalya",
- "guncelleme": "2026-12-07",
+ "guncelleme": "2026-12-14",
  "kanallar": [
+  {
+   "id": "it-liratvit",
+   "ad": "Lira TV",
+   "alt": "news",
+   "ulke": "it",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/sC9ELuY.jpg",
+   "iptv": [
+    "LiraTV.it"
+   ],
+   "url": [
+    "https://a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/playlist.m3u8"
+   ]
+  },
   {
    "id": "it-rainews24it",
    "ad": "Rai News 24",
@@ -155,20 +169,6 @@
    ],
    "url": [
     "https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8"
-   ]
-  },
-  {
-   "id": "it-liratvit",
-   "ad": "Lira TV",
-   "alt": "news",
-   "ulke": "it",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/sC9ELuY.jpg",
-   "iptv": [
-    "LiraTV.it"
-   ],
-   "url": [
-    "https://a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/playlist.m3u8"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
  "ulke": "be",
  "ad": "Belçika",
- "guncelleme": "2026-12-07",
+ "guncelleme": "2026-12-14",
  "kanallar": [
   {
    "id": "be-sterktvbe",
@@ -18,6 +18,20 @@
    ]
   },
   {
+   "id": "be-bamtvbe",
+   "ad": "BAM-TV",
+   "alt": "culture",
+   "ulke": "be",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/9UmR6cs.png",
+   "iptv": [
+    "BAMTV.be"
+   ],
+   "url": [
+    "https://bamlive.tv/hls/bamtv.m3u8"
+   ]
+  },
+  {
    "id": "be-atvbe",
    "ad": "ATV",
    "alt": "general",
@@ -29,20 +43,6 @@
    ],
    "url": [
     "https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8"
-   ]
-  },
-  {
-   "id": "be-launebe",
-   "ad": "La Une",
-   "alt": "entertainment",
-   "ulke": "be",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/jMwZp7z.png",
-   "iptv": [
-    "LaUne.be"
-   ],
-   "url": [
-    "http://41.205.93.154/LA-UNE/index.m3u8"
    ]
   },
   {
@@ -85,20 +85,6 @@
    ],
    "url": [
     "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8"
-   ]
-  },
-  {
-   "id": "be-bamtvbe",
-   "ad": "BAM-TV",
-   "alt": "culture",
-   "ulke": "be",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/9UmR6cs.png",
-   "iptv": [
-    "BAMTV.be"
-   ],
-   "url": [
-    "https://bamlive.tv/hls/bamtv.m3u8"
    ]
   }
  ]

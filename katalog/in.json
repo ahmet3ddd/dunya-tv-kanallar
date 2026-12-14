@@ -1,7 +1,7 @@
 {
  "ulke": "in",
  "ad": "Hindistan",
- "guncelleme": "2026-12-07",
+ "guncelleme": "2026-12-14",
  "kanallar": [
   {
    "id": "in-9plusnewsin",
@@ -106,7 +106,7 @@
    "ad": "ANB News",
    "alt": "news",
    "ulke": "in",
-   "kalite": "FHD",
+   "kalite": "HD",
    "logo": "https://i.imgur.com/8LjMtnk.png",
    "iptv": [
     "ANBNews.in"

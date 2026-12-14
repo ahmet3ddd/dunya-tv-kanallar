@@ -1,8 +1,22 @@
 {
  "ulke": "ca",
  "ad": "Kanada",
- "guncelleme": "2026-12-07",
+ "guncelleme": "2026-12-14",
  "kanallar": [
+  {
+   "id": "ca-cbcnewsnetworkca",
+   "ad": "CBC News Network",
+   "alt": "news",
+   "ulke": "ca",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/SjTdhvJ.png",
+   "iptv": [
+    "CBCNewsNetwork.ca"
+   ],
+   "url": [
+    "https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8"
+   ]
+  },
   {
    "id": "ca-hamdardtvca",
    "ad": "Hamdard TV",
@@ -155,20 +169,6 @@
    ],
    "url": [
     "http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8"
-   ]
-  },
-  {
-   "id": "ca-cbcnewsnetworkca",
-   "ad": "CBC News Network",
-   "alt": "news",
-   "ulke": "ca",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/SjTdhvJ.png",
-   "iptv": [
-    "CBCNewsNetwork.ca"
-   ],
-   "url": [
-    "https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8"
    ]
   }
  ]

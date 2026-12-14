@@ -1,8 +1,36 @@
 {
  "ulke": "kz",
  "ad": "Kazakistan",
- "guncelleme": "2026-12-07",
+ "guncelleme": "2026-12-14",
  "kanallar": [
+  {
+   "id": "kz-abaitvkz",
+   "ad": "Abai TV",
+   "alt": "culture",
+   "ulke": "kz",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/Nw2R7Dq.png",
+   "iptv": [
+    "AbaiTV.kz"
+   ],
+   "url": [
+    "https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "kz-jibekjolykz",
+   "ad": "Jibek Joly",
+   "alt": "general",
+   "ulke": "kz",
+   "kalite": "FHD",
+   "logo": "https://i.imgur.com/SqyXtgK.png",
+   "iptv": [
+    "JibekJoly.kz"
+   ],
+   "url": [
+    "https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8"
+   ]
+  },
   {
    "id": "kz-silkwaykz",
    "ad": "Silk Way",
@@ -74,31 +102,17 @@
    ]
   },
   {
-   "id": "kz-abaitvkz",
-   "ad": "Abai TV",
-   "alt": "culture",
-   "ulke": "kz",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/Nw2R7Dq.png",
-   "iptv": [
-    "AbaiTV.kz"
-   ],
-   "url": [
-    "https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8"
-   ]
-  },
-  {
-   "id": "kz-jibekjolykz",
-   "ad": "Jibek Joly",
+   "id": "kz-qazaqstankz",
+   "ad": "Qazaqstan",
    "alt": "general",
    "ulke": "kz",
-   "kalite": "FHD",
-   "logo": "https://i.imgur.com/SqyXtgK.png",
+   "kalite": "SD",
+   "logo": "https://i.imgur.com/oI8g396.png",
    "iptv": [
-    "JibekJoly.kz"
+    "Qazaqstan.kz"
    ],
    "url": [
-    "https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8"
+    "https://fs.uplink.kz/qazaqstan/mono.m3u8?token=onlinetv"
    ]
   }
  ]

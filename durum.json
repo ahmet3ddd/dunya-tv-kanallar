@@ -135,6 +135,7 @@
 "Ani.ru",
 "AnimalPlanet.jp",
 "AnimationShowChannel.cn",
+"AnimationVideoPhotoWebTV.fr",
 "Animaux.fr",
 "Animax.jp",
 "AnshunComprehensiveNewsChannel.cn",
@@ -161,6 +162,7 @@
 "BFMDICIHauteProvence.fr",
 "BFMGrandLille.fr",
 "BFMGrandLittoral.fr",
+"BFMGrandsReportages.fr",
 "BFMLyon.fr",
 "BFMMarseille.fr",
 "BFMNormandie.fr",
@@ -227,6 +229,7 @@
 "Bollywood.ru",
 "Bolt.ru",
 "Boomerang.fr",
+"BoxOfficeThriller.fr",
 "BrionnaisTV.fr",
 "BubOkkoTV.ru",
 "CCTV1.cn",
@@ -919,6 +922,7 @@
 "Mezhdunet.ru",
 "Mezzo.fr",
 "MezzoLive.fr",
+"Mieux.fr",
 "Millet.ru",
 "MiniDisco.ru",
 "MiniJam.ru",
@@ -1110,6 +1114,7 @@
 "PeretzInternational.ru",
 "Persiana1.fr",
 "PersianaBillboard.fr",
+"PersianaChina.fr",
 "PersianaCinema.fr",
 "PersianaDocs.fr",
 "PersianaEmirates.fr",
@@ -1180,6 +1185,10 @@
 "RENTVInternational.ru",
 "RKBNEWS24.jp",
 "RMCLife.fr",
+"RMCMecanic.fr",
+"RMCMystere.fr",
+"RMCTalkInfo.fr",
+"RMCWow.fr",
 "RT.ru",
 "RTArabic.ru",
 "RTBalkan.ru",
@@ -1397,6 +1406,7 @@
 "TV7Colmar.fr",
 "TV8MoselleEst.fr",
 "TVAlsace.fr",
+"TVAlsaceInternational.fr",
 "TVAsahi.jp",
 "TVBRICSChinese.cn",
 "TVBRICSRussian.ru",
@@ -1473,6 +1483,7 @@
 "TraceUrban.fr",
 "TraceVanillaIslands.fr",
 "TravelPlusAdventure.ru",
+"TrottersTV.fr",
 "TrueLove.ru",
 "TsentrKrasnoyarsk.ru",
 "Tsvetnyashki.ru",
@@ -1676,6 +1687,7 @@
 "zenith.fr"
 ],
 "hata": {
-"cctv9": 1
+"cctv9": 2,
+"guangdong": 1
 }
 }

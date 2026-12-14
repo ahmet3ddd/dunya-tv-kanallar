@@ -1,7 +1,7 @@
 {
  "ulke": "ua",
  "ad": "Ukrayna",
- "guncelleme": "2026-12-07",
+ "guncelleme": "2026-12-14",
  "kanallar": [
   {
    "id": "ua-armytvua",
@@ -88,20 +88,6 @@
    ]
   },
   {
-   "id": "ua-ptvua",
-   "ad": "PTV",
-   "alt": "news",
-   "ulke": "ua",
-   "kalite": "SD",
-   "logo": "https://i.imgur.com/WDHoSVz.png",
-   "iptv": [
-    "PTV.ua"
-   ],
-   "url": [
-    "https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8"
-   ]
-  },
-  {
    "id": "ua-sk1ua",
    "ad": "SK 1",
    "alt": "news",
@@ -169,6 +155,20 @@
    ],
    "url": [
     "https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8"
+   ]
+  },
+  {
+   "id": "ua-reporterua",
+   "ad": "Reporter",
+   "alt": "news",
+   "ulke": "ua",
+   "kalite": "HD",
+   "logo": "https://i.imgur.com/LyA3kBR.png",
+   "iptv": [
+    "Reporter.ua"
+   ],
+   "url": [
+    "http://cdn1.live-tv.od.ua:8081/31chod/31chod-abr/31chod/31chod/playlist.m3u8"
    ]
   }
  ]
